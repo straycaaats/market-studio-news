@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T10:23:39.602Z",
-  "asOf": "2026-12-01",
+  "generatedAt": "2026-12-02T06:27:27.176Z",
+  "asOf": "2026-12-02",
   "edition": "EVENING",
   "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 5,
-    "newsMemoryTotal": 245,
+    "fetchedToday": 2,
+    "newsMemoryTotal": 247,
     "considered": 0,
     "adoptedCards": 0,
     "failedSources": 0
@@ -16,14 +16,14 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-01T10:23:39.602Z"
+      "fetchedAt": "2026-12-02T06:27:27.176Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 67,
-      "added": 4,
-      "fetchedAt": "2026-12-01T10:23:39.602Z"
+      "read": 69,
+      "added": 2,
+      "fetchedAt": "2026-12-02T06:27:27.176Z"
     }
   ],
   "sourceAudit": [
