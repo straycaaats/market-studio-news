@@ -1,29 +1,29 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-02T17:15:11.683Z",
+  "generatedAt": "2026-12-03T10:54:48.959Z",
   "asOf": "2026-12-03",
-  "edition": "MORNING",
+  "edition": "EVENING",
   "sourceResults": [
     {
       "source": "総務省統計局",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-02T17:15:11.683Z"
+      "fetchedAt": "2026-12-03T10:54:48.959Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 71,
-      "added": 2,
-      "fetchedAt": "2026-12-02T17:15:11.683Z"
+      "added": 1,
+      "fetchedAt": "2026-12-03T10:54:48.959Z"
     }
   ],
   "counts": {
-    "fetchedToday": 2,
-    "newsMemoryTotal": 249,
-    "considered": 1,
-    "adoptedCards": 1,
+    "fetchedToday": 3,
+    "newsMemoryTotal": 250,
+    "considered": 0,
+    "adoptedCards": 0,
     "failedSources": 0
   }
 }
