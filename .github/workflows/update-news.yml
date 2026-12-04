@@ -42,6 +42,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+      # deploy-pages may fail transiently while fetching the artifact
+      # ("No artifacts named github-pages were found" even when it exists).
+      # Retry the deployment once after a short wait in that case.
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
