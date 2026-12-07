@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-06T17:37:01.681Z",
+  "generatedAt": "2026-12-07T02:59:44.680Z",
   "asOf": "2026-12-07",
   "edition": "MORNING",
   "sourceResults": [
@@ -9,19 +9,19 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-06T17:37:01.681Z"
+      "fetchedAt": "2026-12-07T02:59:44.680Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 62,
-      "added": 0,
-      "fetchedAt": "2026-12-06T17:37:01.681Z"
+      "read": 63,
+      "added": 3,
+      "fetchedAt": "2026-12-07T02:59:44.680Z"
     }
   ],
   "counts": {
-    "fetchedToday": 0,
-    "newsMemoryTotal": 250,
+    "fetchedToday": 3,
+    "newsMemoryTotal": 253,
     "considered": 0,
     "adoptedCards": 0,
     "failedSources": 0
