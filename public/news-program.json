@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T04:01:42.870Z",
+  "generatedAt": "2026-12-16T09:42:04.153Z",
   "asOf": "2026-12-16",
   "edition": "EVENING",
   "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 3,
-    "newsMemoryTotal": 272,
-    "considered": 1,
-    "adoptedCards": 1,
+    "fetchedToday": 4,
+    "newsMemoryTotal": 273,
+    "considered": 2,
+    "adoptedCards": 2,
     "failedSources": 0
   },
   "sourceResults": [
@@ -16,14 +16,14 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-16T04:01:42.870Z"
+      "fetchedAt": "2026-12-16T09:42:04.153Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 59,
+      "read": 60,
       "added": 1,
-      "fetchedAt": "2026-12-16T04:01:42.870Z"
+      "fetchedAt": "2026-12-16T09:42:04.153Z"
     }
   ],
   "sourceAudit": [
@@ -42,6 +42,29 @@
   ],
   "summaryMode": "RULE_BASED_VERIFIED_TEXT",
   "cards": [
+    {
+      "id": "f42e53a9dc819bdf364ef92f37834d249841fe239175ef91b7096d27511ca219",
+      "category": "金融政策・市場",
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "summary": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました 2026年12月16日 日本銀行 金融経済教育推進機構が主催し、日本銀行が後援するコンクールの審査結果が決定し、日本銀行総裁賞が公表されました。",
+      "whatHappened": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "whatChanged": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました 2026年12月16日 日本銀行 金融経済教育推進機構が主催し、日本銀行が後援するコンクールの審査結果が決定し、日本銀行総裁賞が公表されました。",
+      "relatedThemes": [
+        "銀行・保険"
+      ],
+      "status": "NEW",
+      "source": "日本銀行",
+      "publishedAt": "2026-12-16T05:05:00.000Z",
+      "firstSeenAt": "2026-12-16T09:42:04.153Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+          "url": "https://www.boj.or.jp/about/release_2026/rel261216a.htm",
+          "source": "日本銀行"
+        }
+      ]
+    },
     {
       "id": "064c881bd4ad1208fc068c7f36054099bfa96b089973e728511b3961503d00be",
       "category": "暮らし・消費",
@@ -68,6 +91,7 @@
     }
   ],
   "summary": [
+    "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました 2026年12月16日 日本銀行 金融経済教育推進機構が主催し、日本銀行が後援するコンクールの審査結果が決定し、日本銀行総裁賞が公表されました。",
     "4．募集人員 若干名 5．勤務地 （雇入れ直後） 日本銀行本店（情報サービス局） （変更の範囲） 雇入れ直後と同じ。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
