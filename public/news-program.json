@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T01:00:19.667Z",
+  "generatedAt": "2026-12-19T14:50:30.725Z",
   "asOf": "2026-12-19",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
     "fetchedToday": 3,
     "newsMemoryTotal": 278,
@@ -16,14 +16,14 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-19T01:00:19.667Z"
+      "fetchedAt": "2026-12-19T14:50:30.725Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 64,
+      "read": 63,
       "added": 0,
-      "fetchedAt": "2026-12-19T01:00:19.667Z"
+      "fetchedAt": "2026-12-19T14:50:30.725Z"
     }
   ],
   "sourceAudit": [
