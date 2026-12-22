@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T18:32:09.323Z",
+  "generatedAt": "2026-12-22T03:00:02.785Z",
   "asOf": "2026-12-22",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 5,
-    "newsMemoryTotal": 283,
-    "considered": 1,
-    "adoptedCards": 1,
+    "fetchedToday": 7,
+    "newsMemoryTotal": 285,
+    "considered": 0,
+    "adoptedCards": 0,
     "failedSources": 0
   },
   "sourceResults": [
@@ -16,14 +16,14 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-21T18:32:09.323Z"
+      "fetchedAt": "2026-12-22T03:00:02.785Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 64,
-      "added": 5,
-      "fetchedAt": "2026-12-21T18:32:09.323Z"
+      "read": 63,
+      "added": 2,
+      "fetchedAt": "2026-12-22T03:00:02.785Z"
     }
   ],
   "sourceAudit": [
@@ -41,35 +41,7 @@
     }
   ],
   "summaryMode": "RULE_BASED_VERIFIED_TEXT",
-  "cards": [
-    {
-      "id": "3c33a24e960e3e6c9ca282e11977c58de98462e16584ebd5b96a19d2be1d1d38",
-      "category": "金融政策・市場",
-      "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-      "summary": "実際の勤務形態は採用時に個別に相談のうえ決定します。",
-      "whatHappened": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-      "whatChanged": "実際の勤務形態は採用時に個別に相談のうえ決定します。",
-      "relatedThemes": [
-        "銀行・保険",
-        "小売・消費",
-        "国債・円相場"
-      ],
-      "status": "NEW",
-      "source": "日本銀行",
-      "publishedAt": "2026-12-21T06:00:00.000Z",
-      "firstSeenAt": "2026-12-21T18:32:09.323Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-          "url": "https://www.boj.or.jp/about/recruit/rec261221a.htm",
-          "source": "日本銀行"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "実際の勤務形態は採用時に個別に相談のうえ決定します。"
-  ],
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
