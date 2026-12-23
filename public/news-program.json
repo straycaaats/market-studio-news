@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T16:26:26.371Z",
+  "generatedAt": "2026-12-23T01:57:13.445Z",
   "asOf": "2026-12-23",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 3,
-    "newsMemoryTotal": 288,
-    "considered": 2,
-    "adoptedCards": 1,
+    "fetchedToday": 4,
+    "newsMemoryTotal": 289,
+    "considered": 0,
+    "adoptedCards": 0,
     "failedSources": 0
   },
   "sourceResults": [
@@ -16,14 +16,14 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-22T16:26:26.371Z"
+      "fetchedAt": "2026-12-23T01:57:13.445Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 65,
-      "added": 3,
-      "fetchedAt": "2026-12-22T16:26:26.371Z"
+      "read": 67,
+      "added": 1,
+      "fetchedAt": "2026-12-23T01:57:13.445Z"
     }
   ],
   "sourceAudit": [
@@ -41,35 +41,7 @@
     }
   ],
   "summaryMode": "RULE_BASED_VERIFIED_TEXT",
-  "cards": [
-    {
-      "id": "8a308648d73fce67f360e0d4fb42193e4ba7f670f691db325469ab8412705fbb",
-      "category": "金融政策・市場",
-      "title": "営業毎旬報告（12月20日現在）",
-      "summary": "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円",
-      "whatHappened": "営業毎旬報告（12月20日現在）",
-      "whatChanged": "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円",
-      "relatedThemes": [
-        "銀行・保険",
-        "輸出・製造業",
-        "国債・円相場"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "日本銀行",
-      "publishedAt": "2026-12-22T01:00:00.000Z",
-      "firstSeenAt": "2026-12-22T03:00:02.785Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "営業毎旬報告（12月20日現在）",
-          "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
-          "source": "日本銀行"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円"
-  ],
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
