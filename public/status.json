@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-26T02:01:28.135Z",
-  "asOf": "2026-12-26",
+  "generatedAt": "2026-12-26T15:28:16.126Z",
+  "asOf": "2026-12-27",
   "edition": "MORNING",
   "sourceResults": [
     {
@@ -9,18 +9,18 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-26T02:01:28.135Z"
+      "fetchedAt": "2026-12-26T15:28:16.126Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 82,
+      "read": 79,
       "added": 0,
-      "fetchedAt": "2026-12-26T02:01:28.135Z"
+      "fetchedAt": "2026-12-26T15:28:16.126Z"
     }
   ],
   "counts": {
-    "fetchedToday": 6,
+    "fetchedToday": 0,
     "newsMemoryTotal": 304,
     "considered": 0,
     "adoptedCards": 0,
