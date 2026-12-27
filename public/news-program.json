@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:28:16.126Z",
+  "generatedAt": "2026-12-27T01:10:50.604Z",
   "asOf": "2026-12-27",
   "edition": "MORNING",
   "heading": "今日見る材料",
@@ -16,14 +16,14 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-26T15:28:16.126Z"
+      "fetchedAt": "2026-12-27T01:10:50.604Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 79,
+      "read": 76,
       "added": 0,
-      "fetchedAt": "2026-12-26T15:28:16.126Z"
+      "fetchedAt": "2026-12-27T01:10:50.604Z"
     }
   ],
   "sourceAudit": [
