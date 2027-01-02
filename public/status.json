@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2027-01-01T17:02:44.138Z",
+  "generatedAt": "2027-01-02T02:25:33.505Z",
   "asOf": "2027-01-02",
   "edition": "MORNING",
   "sourceResults": [
@@ -9,14 +9,14 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2027-01-01T17:02:44.138Z"
+      "fetchedAt": "2027-01-02T02:25:33.505Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 70,
       "added": 0,
-      "fetchedAt": "2027-01-01T17:02:44.138Z"
+      "fetchedAt": "2027-01-02T02:25:33.505Z"
     }
   ],
   "counts": {
